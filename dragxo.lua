@@ -10,7 +10,7 @@ local TeleportService   = game:GetService("TeleportService")
 local UIS               = game:GetService("UserInputService")
 local LP                = Players.LocalPlayer
 
-local SCRIPT_URL = "PUT_YOUR_RAW_URL_HERE"
+local SCRIPT_URL = "https://raw.githubusercontent.com/eliastiet53-tech/dragxo./refs/heads/main/dragxo.lua"
 
 local cfg = {
     autoBounty = false,
